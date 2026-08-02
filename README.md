@@ -3,7 +3,7 @@
 **AI-powered property-management platform that automates tenant communication, leasing, and operations.**
 
 ### 🔗 [Live demo → propertyai.kognio.ai](https://propertyai.kognio.ai)
-Demo login: **`jehanzaib@propertyai.com`** / **`test123`**
+Demo login: **`demo@kognio.ai`** / **`Demo1234!`**
 
 ---
 
