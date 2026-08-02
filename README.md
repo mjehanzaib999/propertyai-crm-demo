@@ -22,6 +22,15 @@ PropertyAI is an AI tenant-comms + operations layer on top of any PMS (built wit
 
 Spanning **4 personas** (property managers, tenants, agents, investors), **~45 use cases**, **240+ API endpoints**, and **50+ UI screens**.
 
+## 🤖 AI features — try them live
+Powered by Claude (via OpenRouter), grounded in the demo's real data:
+
+- **Portfolio Copilot** — a streaming chat assistant that reasons over your *entire* portfolio (rent roll, delinquencies, leases, maintenance). Ask *"Who's behind on rent and what should I do first?"* and watch it answer live.
+- **Tenant Retention Radar** — AI risk-scores every tenant for churn / late-payment with the reasons and a recommended action; one click drafts the outreach message.
+- **AI tenant messaging** (rent reminders, renewals, check-ins) and **AI listing copy** (description, social, email).
+
+> In the app, look for the **✨ AI** tags in the sidebar and the "💡 how to use" note at the top of each AI screen.
+
 ## Tech
 - **Backend:** FastAPI, async SQLAlchemy 2.0, Alembic, PostgreSQL
 - **Frontend:** React 18 + TypeScript + Vite (served same-origin by the API)
