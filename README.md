@@ -25,11 +25,14 @@ Spanning **4 personas** (property managers, tenants, agents, investors), **~45 u
 ## 🤖 AI features — try them live
 Powered by Claude (via OpenRouter), grounded in the demo's real data:
 
-- **Portfolio Copilot** — a streaming chat assistant that reasons over your *entire* portfolio (rent roll, delinquencies, leases, maintenance). Ask *"Who's behind on rent and what should I do first?"* and watch it answer live.
-- **Tenant Retention Radar** — AI risk-scores every tenant for churn / late-payment with the reasons and a recommended action; one click drafts the outreach message.
-- **AI tenant messaging** (rent reminders, renewals, check-ins) and **AI listing copy** (description, social, email).
+- **[Portfolio Copilot](docs/ai/portfolio-copilot.md)** — a streaming chat assistant that reasons over your *entire* portfolio (rent roll, delinquencies, leases, maintenance). Ask *"Who's behind on rent and what should I do first?"* and watch it answer live.
+- **[Tenant Retention Radar](docs/ai/tenant-retention-radar.md)** — AI risk-scores every tenant for churn / late-payment with the reasons and a recommended action; one click drafts the outreach message.
+- **[AI tenant messaging](docs/ai/ai-tenant-messaging.md)** (rent reminders, renewals, check-ins) and **[AI listing copy](docs/ai/ai-listing-copy.md)** (description, social, email).
+- **[Lease intake extraction](docs/ai/lease-intake-extraction.md)** (lease → structured terms) and **[knowledge base Q&A](docs/ai/knowledge-base-qa.md)** (grounded FAQ deflection).
 
 > In the app, look for the **✨ AI** tags in the sidebar and the "💡 how to use" note at the top of each AI screen.
+
+**→ Full AI use-case docs: [docs/ai/](docs/ai/)**
 
 ## Tech
 - **Backend:** FastAPI, async SQLAlchemy 2.0, Alembic, PostgreSQL
